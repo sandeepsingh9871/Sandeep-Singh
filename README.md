@@ -82,12 +82,6 @@ Machine learning pipeline predicting 30-day readmission risk on 101,766 patient 
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandeepsingh9871&show_icons=true&theme=light&hide_border=true)
-
----
-
 ## 🔗 Connect With Me
 
 | Platform | Link |
